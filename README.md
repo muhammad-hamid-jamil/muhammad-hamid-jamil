@@ -13,9 +13,9 @@ Based in Lahore, Pakistan. Currently Frontend / Full Stack Web Developer at Webs
 ---
 
 ## 🛠️ Tech & Tools
-**Frontend:** HTML5 · CSS3 · JavaScript · React.js · Tailwind · Bootstrap · Elementor  
+**Frontend:** HTML5 · CSS3 · JavaScript · React.js · Tailwind · alpine js · Bootstrap · Elementor  
 **E-commerce / CMS:** Shopify (Liquid & headless) · WordPress · WooCommerce  
-**Backend / APIs:** PHP · MySQL · REST APIs · Node.js (basic)  
+**Backend / APIs:** PHP · MySQL · REST APIs · Node.js (basic) · Laravel
 **Other:** Git · Figma → Web · CPanel · Hostinger · Google Search Console
 
 ---
