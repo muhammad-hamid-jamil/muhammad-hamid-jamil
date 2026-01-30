@@ -1,5 +1,5 @@
 # Hi, I'm Muhammad Hamid 👋
-**Full-Stack Frontend Developer** — React · Shopify · WordPress · Headless CMS  
+**Full-Stack Frontend Developer**  React · Shopify · WordPress · Headless CMS  
 Based in Lahore, Pakistan. Currently Frontend / Full Stack Web Developer at Websol Solutions (since Aug 2023). 
 
 ---
