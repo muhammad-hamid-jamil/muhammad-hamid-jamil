@@ -7,7 +7,8 @@
 Full-stack web developer and team lead in Lahore, working with clients worldwide
 
 <a href="https://muhammad-hamid.vercel.app/"><img alt="See my portfolio" src="https://img.shields.io/badge/See%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="mailto:mhamiddeveloper@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="mailto:muhammadhamidjamil0@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://wa.me/923317900924"><img alt="WhatsApp +92 331 7900924" src="https://img.shields.io/badge/WhatsApp%20%2B92%20331%207900924-128C4A?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/muhammad-hamid-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 
 | 4+ years | 47+ sites and stores | 9 countries |
@@ -116,4 +117,4 @@ BS Software Engineering, Riphah International University (2024)
 
 ## Have a project in mind?
 
-Send me your current site or a short description of what you need: **[mhamiddeveloper@gmail.com](mailto:mhamiddeveloper@gmail.com)**
+Send me your current site or a short description of what you need: **[muhammadhamidjamil0@gmail.com](mailto:muhammadhamidjamil0@gmail.com)** or WhatsApp **[+92 331 7900924](https://wa.me/923317900924)**
