@@ -4,7 +4,7 @@
 
 ### I build online stores and websites that sell, load fast and keep working.
 
-Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Reach | Brand Collaborations | E-Commerce | WordPress | Shopify | Flutter | React | Laravel | Custom Plugins & Payment Gateways
+Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Grow Online | Brand Collaborations | E-Commerce | WordPress | Shopify | Flutter | React | Laravel | Custom Plugins & Payment Gateways
 
 <a href="https://muhammad-hamid.vercel.app/"><img alt="See my portfolio" src="https://img.shields.io/badge/See%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
 <a href="mailto:muhammadhamidjamil0@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -26,20 +26,59 @@ Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Reach | B
 | **Payments that work at checkout** | Card, Apple Pay and Google Pay gateways with 3DS and refunds, plus JazzCash and Easypaisa |
 | **To leave an old platform** | Moves from legacy CMSs to Shopify that keep your design and content |
 | **A web app or API** | Dashboards, order management and real-time tracking in Laravel, Node.js and React |
+| **AI in your store or site** | Support chatbots, smart search, product content and automated forms, WhatsApp and CRM tasks |
+| **A hacked or unsafe site fixed** | Malware removal, plugin and theme fixes, login protection and working backups |
 | **A faster, easier-to-find site** | Core Web Vitals and technical SEO. Lighthouse scores went up 60–80% on several projects |
 
 ## Featured work
 
-| Project | What I built | Built with |
-| --- | --- | --- |
-| **[Taylr payment gateway](https://github.com/muhammad-hamid-jamil/Autify-Digital-Taylr-Payment-Gateway-WooCommerce-)** | WooCommerce gateway with hosted and direct card payments, Apple Pay, Google Pay, 3DS and refunds | PHP, JavaScript |
-| **[JazzCash and Easypaisa gateways](https://github.com/muhammad-hamid-jamil/wc-gateways-pakistan)** | Open plugin for two of Pakistan's most used payment methods, with signed callbacks | PHP, WooCommerce |
-| **[Anatomie](https://www.anatomie.com)** | Collection templates, product search and filters for a US luxury travel clothing brand | Shopify Plus, Liquid |
-| **[The Patchee](https://www.thepatchee.com)** | Stores for Bangladesh, Sri Lanka and the Maldives with local currency and checkout | Shopify, Liquid |
-| **[Al Dar Aljadeed](https://github.com/muhammad-hamid-jamil/Aldar-Real-Estate-WordPress-REST-API)** | Property search across all seven emirates in 10+ languages | Headless WordPress, REST API |
-| **[Trend Windows](https://github.com/muhammad-hamid-jamil/Trendwindows-Shopify-Migration)** | Legacy CMS moved to Shopify with the original design kept | Shopify |
+| Project | What I built | Built with | Links |
+| --- | --- | --- | --- |
+| **Taylr payment gateway** | WooCommerce gateway with hosted and direct card payments, Apple Pay, Google Pay, 3DS and refunds | PHP, JavaScript | [Case study](https://github.com/muhammad-hamid-jamil/Autify-Digital-Taylr-Payment-Gateway-WooCommerce-) |
+| **JazzCash and Easypaisa gateways** | Plugin for two of Pakistan's most used payment methods, with signed callbacks | PHP, WooCommerce | [View code](https://github.com/muhammad-hamid-jamil/wc-gateways-pakistan) |
+| **Anatomie** | Collection templates, product search and filters for a US luxury travel clothing brand | Shopify Plus, Liquid | [Visit site](https://www.anatomie.com) |
+| **The Patchee** | Stores for three countries with local currency and checkout | Shopify, Liquid | [Bangladesh](https://thepatchee.com) · [Sri Lanka](https://thepatchee.lk) · [Maldives](https://mv.thepatchee.com) |
+| **Al Dar Aljadeed** | Property search across all seven emirates in 10+ languages | Headless WordPress, REST API | [Visit site](https://www.aldar-realestate.com) · [Case study](https://github.com/muhammad-hamid-jamil/Aldar-Real-Estate-WordPress-REST-API) |
+| **Al Ghurair Exchange** | English and Arabic site for a UAE exchange house with 24 branches | Webflow, JavaScript | [Visit site](https://www.alghurairexchange.com) |
 
-[See more projects on my portfolio](https://muhammad-hamid.vercel.app/)
+## More projects
+
+### Shopify
+
+| Project | What it is | Market | Links |
+| --- | --- | --- | --- |
+| **Kerusso** | Christian apparel brand | United States | [Visit site](https://www.kerusso.com) |
+| **Stegbar** | Windows, doors, shower screens and wardrobes | Australia | [Visit site](https://www.stegbar.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/stegbar-shopify-migration) |
+| **Trend Windows & Doors** | Aluminium and timber windows and doors | Australia | [Visit site](https://www.trendwindows.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/Trendwindows-Shopify-Migration) |
+| **Regency Screens** | Shower screens, wardrobes, splashbacks and mirrors | Australia | [Visit site](https://www.regencyscreens.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/Regencyscreens-Shopify-Migration) |
+| **Manna Crockery** | Tableware and home décor, established 1980 | Pakistan | [Visit site](https://www.mannacrockery.pk) |
+| **Adour** | Factory-direct ladies’ footwear | Pakistan | [Visit site](https://www.adour.pk) |
+| **Aodour** | Bags, shoes, beauty and accessories | Pakistan | [Visit site](https://aodour.pk) |
+
+### WordPress and WooCommerce
+
+| Project | What it is | Market | Links |
+| --- | --- | --- | --- |
+| **Algovio Intelligence** | Company platform for an AI development firm | Saudi Arabia, Pakistan | [Visit site](https://www.algoviointelligence.com) |
+| **Edarat Group** | Cloud, data-centre and GPU-as-a-service provider | Saudi Arabia | [Visit site](https://www.edaratgroup.com) |
+| **CBD Boxes** | Custom packaging wholesaler | United States | [Visit site](https://www.cbd-boxes.com) |
+| **Kapital Real Estate** | Commercial property, asset and development management | United Kingdom | [Visit site](https://www.kapitalre.co.uk) |
+| **Myna Accountants** | Crypto tax accountants | United Kingdom | [Visit site](https://www.mynaaccountants.co) |
+| **Nexa Transports** | Hotels and transport for Umrah pilgrims | Saudi Arabia | [Visit site](https://nexatransports.com) |
+| **Umrah Ride Pro** | Airport transfers and chauffeur cars for pilgrims | Saudi Arabia | [Visit site](https://umrahridepro.com) |
+| **Pink Perfect Clinic** | Aesthetic clinic with online booking | Pakistan | [Visit site](https://www.pinkperfect.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Pink-Perfect-PK-WordPress) |
+| **Hepta Engineering** | Laser cutting, welding and metal fabrication | Pakistan | [Visit site](https://heptaengineering.com.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Hepta-Engineering-WordPress) |
+| **Bright Energies** | Coal and biomass fuel supplier | Pakistan | [Visit site](https://brightenergies.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Bright-Energies-WordPress) |
+| **OAK Group** | Footwear machinery and materials supplier | Pakistan | [Visit site](https://oakpakistan.com) |
+| **Best Quran Lesson** | Online Quran and Tajweed classes | Pakistan, UK students | [Visit site](https://bestquranlessons.com) · [Case study](https://github.com/muhammad-hamid-jamil/Best-Quran-Lesson-WordPress) |
+
+### Mobile app
+
+| Project | What it is | Market | Links |
+| --- | --- | --- | --- |
+| **Anycard** | Gift, recharge and gaming cards, with 10K+ downloads | Middle East | [Google Play](https://play.google.com/store/apps/details?id=com.coffye.anycard) |
+
+[See how I built them on my portfolio](https://muhammad-hamid.vercel.app/#work)
 
 ## Skills
 
@@ -61,6 +100,7 @@ Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Reach | B
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white">
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
 </p>
 
 **Backend and data**
