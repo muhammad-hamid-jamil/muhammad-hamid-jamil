@@ -4,7 +4,7 @@
 
 ### I build online stores and websites that sell, load fast and keep working.
 
-Full-stack web developer and team lead in Lahore, working with clients worldwide
+Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Reach | Brand Collaborations | E-Commerce | WordPress | Shopify | Flutter | React | Laravel | Custom Plugins & Payment Gateways
 
 <a href="https://muhammad-hamid.vercel.app/"><img alt="See my portfolio" src="https://img.shields.io/badge/See%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
 <a href="mailto:muhammadhamidjamil0@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
