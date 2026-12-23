@@ -35,7 +35,7 @@ Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Grow Onli
 | Project | What I built | Built with | Links |
 | --- | --- | --- | --- |
 | **Taylr payment gateway** | WooCommerce gateway with hosted and direct card payments, Apple Pay, Google Pay, 3DS and refunds | PHP, JavaScript | [Case study](https://github.com/muhammad-hamid-jamil/Autify-Digital-Taylr-Payment-Gateway-WooCommerce-) |
-| **JazzCash and Easypaisa gateways** | Plugin for two of Pakistan's most used payment methods, with signed callbacks | PHP, WooCommerce | [View code](https://github.com/muhammad-hamid-jamil/wc-gateways-pakistan) |
+| **JazzCash and Easypaisa gateways** | Plugin for two of Pakistan's most used payment methods, with signed callbacks | PHP, WooCommerce | [Docs and demo](https://github.com/muhammad-hamid-jamil/wc-gateways-pakistan) |
 | **Anatomie** | Collection templates, product search and filters for a US luxury travel clothing brand | Shopify Plus, Liquid | [Visit site](https://www.anatomie.com) |
 | **The Patchee** | Stores for three countries with local currency and checkout | Shopify, Liquid | [Bangladesh](https://thepatchee.com) · [Sri Lanka](https://thepatchee.lk) · [Maldives](https://mv.thepatchee.com) |
 | **Al Dar Aljadeed** | Property search across all seven emirates in 10+ languages | Headless WordPress, REST API | [Visit site](https://www.aldar-realestate.com) · [Case study](https://github.com/muhammad-hamid-jamil/Aldar-Real-Estate-WordPress-REST-API) |
