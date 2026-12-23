@@ -105,11 +105,11 @@ Full-stack web developer and team lead in Lahore, working with clients worldwide
 
 | Role | Company | Dates |
 | --- | --- | --- |
-| Full-Stack E-commerce Expert | DevLogics (UK) | Sep 2026 – Present |
-| Senior Software Engineer, Team Lead | Algovio Intelligence | 2026 – Present |
-| WordPress and Shopify Developer, Team Lead | Markoverment (Australia) | Jun 2025 – Present |
-| Full-Stack Developer | Websol Solutions | Aug 2023 – Present |
+| Full-Stack E-commerce Expert | Bugnatics | Sep 2026 – Present |
+| Senior Software Engineer, Team Lead | Algovio Intelligence | Oct 2026 – Present |
 | Senior WordPress / WooCommerce Developer | Autify Digital (UK) | Feb 2025 – Sep 2026 |
+| WordPress and Shopify Developer, Team Lead | Markoverment (Australia) | Jun 2025 – Apr 2026 |
+| Full-Stack Developer | Websol Solutions | Aug 2023 – Feb 2026 |
 | PHP Web Developer | Solinnovation | Jun 2022 – Jul 2023 |
 
 BS Software Engineering, Riphah International University (2024)
