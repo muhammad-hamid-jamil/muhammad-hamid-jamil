@@ -41,45 +41,6 @@ Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Grow Onli
 | **Al Dar Aljadeed** | Property search across all seven emirates in 10+ languages | Headless WordPress, REST API | [Visit site](https://www.aldar-realestate.com) · [Case study](https://github.com/muhammad-hamid-jamil/Aldar-Real-Estate-WordPress-REST-API) |
 | **Al Ghurair Exchange** | English and Arabic site for a UAE exchange house with 24 branches | Webflow, JavaScript | [Visit site](https://www.alghurairexchange.com) |
 
-## More projects
-
-### Shopify
-
-| Project | What it is | Market | Links |
-| --- | --- | --- | --- |
-| **Kerusso** | Christian apparel brand | United States | [Visit site](https://www.kerusso.com) |
-| **Stegbar** | Windows, doors, shower screens and wardrobes | Australia | [Visit site](https://www.stegbar.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/stegbar-shopify-migration) |
-| **Trend Windows & Doors** | Aluminium and timber windows and doors | Australia | [Visit site](https://www.trendwindows.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/Trendwindows-Shopify-Migration) |
-| **Regency Screens** | Shower screens, wardrobes, splashbacks and mirrors | Australia | [Visit site](https://www.regencyscreens.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/Regencyscreens-Shopify-Migration) |
-| **Manna Crockery** | Tableware and home décor, established 1980 | Pakistan | [Visit site](https://www.mannacrockery.pk) |
-| **Adour** | Factory-direct ladies’ footwear | Pakistan | [Visit site](https://www.adour.pk) |
-| **Aodour** | Bags, shoes, beauty and accessories | Pakistan | [Visit site](https://aodour.pk) |
-
-### WordPress and WooCommerce
-
-| Project | What it is | Market | Links |
-| --- | --- | --- | --- |
-| **Algovio Intelligence** | Company platform for an AI development firm | Saudi Arabia, Pakistan | [Visit site](https://www.algoviointelligence.com) |
-| **Edarat Group** | Cloud, data-centre and GPU-as-a-service provider | Saudi Arabia | [Visit site](https://www.edaratgroup.com) |
-| **CBD Boxes** | Custom packaging wholesaler | United States | [Visit site](https://www.cbd-boxes.com) |
-| **Kapital Real Estate** | Commercial property, asset and development management | United Kingdom | [Visit site](https://www.kapitalre.co.uk) |
-| **Myna Accountants** | Crypto tax accountants | United Kingdom | [Visit site](https://www.mynaaccountants.co) |
-| **Nexa Transports** | Hotels and transport for Umrah pilgrims | Saudi Arabia | [Visit site](https://nexatransports.com) |
-| **Umrah Ride Pro** | Airport transfers and chauffeur cars for pilgrims | Saudi Arabia | [Visit site](https://umrahridepro.com) |
-| **Pink Perfect Clinic** | Aesthetic clinic with online booking | Pakistan | [Visit site](https://www.pinkperfect.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Pink-Perfect-PK-WordPress) |
-| **Hepta Engineering** | Laser cutting, welding and metal fabrication | Pakistan | [Visit site](https://heptaengineering.com.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Hepta-Engineering-WordPress) |
-| **Bright Energies** | Coal and biomass fuel supplier | Pakistan | [Visit site](https://brightenergies.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Bright-Energies-WordPress) |
-| **OAK Group** | Footwear machinery and materials supplier | Pakistan | [Visit site](https://oakpakistan.com) |
-| **Best Quran Lesson** | Online Quran and Tajweed classes | Pakistan, UK students | [Visit site](https://bestquranlessons.com) · [Case study](https://github.com/muhammad-hamid-jamil/Best-Quran-Lesson-WordPress) |
-
-### Mobile app
-
-| Project | What it is | Market | Links |
-| --- | --- | --- | --- |
-| **Anycard** | Gift, recharge and gaming cards, with 10K+ downloads | Middle East | [Google Play](https://play.google.com/store/apps/details?id=com.coffye.anycard) |
-
-[See how I built them on my portfolio](https://muhammad-hamid.vercel.app/#work)
-
 ## Skills
 
 **E-commerce and CMS**
@@ -141,6 +102,45 @@ Senior Software Engineer | AI, Tech & Digital Content | Helping Brands Grow Onli
 2. **Build.** I work in sprints and review the code before it ships, including anything written with AI tools.
 3. **Test.** I check responsive layouts, speed and SEO before launch.
 4. **Launch and support.** I handle deployment and look after the site once it's live.
+
+## More projects
+
+### Shopify
+
+| Project | What it is | Market | Links |
+| --- | --- | --- | --- |
+| **Kerusso** | Christian apparel brand | United States | [Visit site](https://www.kerusso.com) |
+| **Stegbar** | Windows, doors, shower screens and wardrobes | Australia | [Visit site](https://www.stegbar.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/stegbar-shopify-migration) |
+| **Trend Windows & Doors** | Aluminium and timber windows and doors | Australia | [Visit site](https://www.trendwindows.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/Trendwindows-Shopify-Migration) |
+| **Regency Screens** | Shower screens, wardrobes, splashbacks and mirrors | Australia | [Visit site](https://www.regencyscreens.com.au) · [Case study](https://github.com/muhammad-hamid-jamil/Regencyscreens-Shopify-Migration) |
+| **Manna Crockery** | Tableware and home décor, established 1980 | Pakistan | [Visit site](https://www.mannacrockery.pk) |
+| **Adour** | Factory-direct ladies’ footwear | Pakistan | [Visit site](https://www.adour.pk) |
+| **Aodour** | Bags, shoes, beauty and accessories | Pakistan | [Visit site](https://aodour.pk) |
+
+### WordPress and WooCommerce
+
+| Project | What it is | Market | Links |
+| --- | --- | --- | --- |
+| **Algovio Intelligence** | Company platform for an AI development firm | Saudi Arabia, Pakistan | [Visit site](https://www.algoviointelligence.com) |
+| **Edarat Group** | Cloud, data-centre and GPU-as-a-service provider | Saudi Arabia | [Visit site](https://www.edaratgroup.com) |
+| **CBD Boxes** | Custom packaging wholesaler | United States | [Visit site](https://www.cbd-boxes.com) |
+| **Kapital Real Estate** | Commercial property, asset and development management | United Kingdom | [Visit site](https://www.kapitalre.co.uk) |
+| **Myna Accountants** | Crypto tax accountants | United Kingdom | [Visit site](https://www.mynaaccountants.co) |
+| **Nexa Transports** | Hotels and transport for Umrah pilgrims | Saudi Arabia | [Visit site](https://nexatransports.com) |
+| **Umrah Ride Pro** | Airport transfers and chauffeur cars for pilgrims | Saudi Arabia | [Visit site](https://umrahridepro.com) |
+| **Pink Perfect Clinic** | Aesthetic clinic with online booking | Pakistan | [Visit site](https://www.pinkperfect.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Pink-Perfect-PK-WordPress) |
+| **Hepta Engineering** | Laser cutting, welding and metal fabrication | Pakistan | [Visit site](https://heptaengineering.com.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Hepta-Engineering-WordPress) |
+| **Bright Energies** | Coal and biomass fuel supplier | Pakistan | [Visit site](https://brightenergies.pk) · [Case study](https://github.com/muhammad-hamid-jamil/Bright-Energies-WordPress) |
+| **OAK Group** | Footwear machinery and materials supplier | Pakistan | [Visit site](https://oakpakistan.com) |
+| **Best Quran Lesson** | Online Quran and Tajweed classes | Pakistan, UK students | [Visit site](https://bestquranlessons.com) · [Case study](https://github.com/muhammad-hamid-jamil/Best-Quran-Lesson-WordPress) |
+
+### Mobile app
+
+| Project | What it is | Market | Links |
+| --- | --- | --- | --- |
+| **Anycard** | Gift, recharge and gaming cards, with 10K+ downloads | Middle East | [Google Play](https://play.google.com/store/apps/details?id=com.coffye.anycard) |
+
+[See how I built them on my portfolio](https://muhammad-hamid.vercel.app/#work)
 
 ## Experience
 
