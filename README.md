@@ -44,22 +44,27 @@ Full-stack web developer and team lead in Lahore, working with clients worldwide
 
 **E-commerce and CMS**
 
+<p>
 <img alt="Shopify Plus" src="https://img.shields.io/badge/Shopify%20Plus-7AB55C?style=for-the-badge&logo=shopify&logoColor=white">
 <img alt="Liquid" src="https://img.shields.io/badge/Liquid-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white">
 <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white">
 <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
 <img alt="Webflow" src="https://img.shields.io/badge/Webflow-146EF5?style=for-the-badge&logo=webflow&logoColor=white">
+</p>
 
 **Frontend**
 
+<p>
 <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white">
+</p>
 
 **Backend and data**
 
+<p>
 <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
 <img alt="Laravel" src="https://img.shields.io/badge/Laravel-D92D20?style=for-the-badge&logo=laravel&logoColor=white">
 <img alt="Node.js" src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white">
@@ -67,22 +72,27 @@ Full-stack web developer and team lead in Lahore, working with clients worldwide
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-13804A?style=for-the-badge&logo=mongodb&logoColor=white">
 <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1F8A5B?style=for-the-badge&logo=supabase&logoColor=white">
+</p>
 
 **Payments**
 
+<p>
 <img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white">
 <img alt="Apple Pay" src="https://img.shields.io/badge/Apple%20Pay-000000?style=for-the-badge&logo=applepay&logoColor=white">
 <img alt="Google Pay" src="https://img.shields.io/badge/Google%20Pay-4285F4?style=for-the-badge&logo=googlepay&logoColor=white">
 <img alt="PayPal" src="https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white">
+</p>
 
 **Tools and AI**
 
+<p>
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
 <img alt="Postman" src="https://img.shields.io/badge/Postman-D9480F?style=for-the-badge&logo=postman&logoColor=white">
 <img alt="Figma" src="https://img.shields.io/badge/Figma-A83A1B?style=for-the-badge&logo=figma&logoColor=white">
 <img alt="Claude" src="https://img.shields.io/badge/Claude-B8573A?style=for-the-badge&logo=claude&logoColor=white">
 <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white">
+</p>
 
 ## How a project runs
 
