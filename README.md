@@ -1,41 +1,109 @@
-# Hi, I'm Muhammad Hamid
+<div align="center">
 
-I'm a full-stack web developer from Lahore. For the past 4+ years I've been building online stores, business websites and the backend systems behind them. So far that's 47+ sites and stores for clients in 9 countries.
+# Muhammad Hamid
 
-Most of my work is in Shopify, WordPress/WooCommerce and Laravel, with React or Node.js when a project needs it. I also lead developers, so planning, estimates and code review are part of my week.
+### I build online stores and websites that sell, load fast and keep working.
 
-## Selected work
+Full-stack web developer and team lead in Lahore, working with clients worldwide
 
-- **[Taylr payment gateway for WooCommerce](https://github.com/muhammad-hamid-jamil/Autify-Digital-Taylr-Payment-Gateway-WooCommerce-)**: Hosted and direct card payments, Apple Pay, Google Pay, 3DS, refunds and webhooks. Works with Classic and Block checkout.
-- **[Anatomie](https://www.anatomie.com)**: Collection templates, product search and filtering for a US fashion brand on Shopify Plus.
-- **[The Patchee](https://www.thepatchee.com)**: Shopify stores for Bangladesh, Sri Lanka and the Maldives, each with its own currency and local payment options.
-- **[Al Dar Aljadeed Real Estate](https://github.com/muhammad-hamid-jamil/Aldar-Real-Estate-WordPress-REST-API)**: Headless WordPress property platform with custom plugins and CRM integration.
+<a href="https://muhammad-hamid.vercel.app/"><img alt="See my portfolio" src="https://img.shields.io/badge/See%20my%20portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="mailto:mhamiddeveloper@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/muhammad-hamid-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 
-More projects are on [my portfolio](https://muhammad-hamid.vercel.app/).
+| 4+ years | 47+ sites and stores | 9 countries |
+| :---: | :---: | :---: |
+| building for production | delivered | served |
 
-## What I work with
+</div>
 
-| Area | Tools |
+## How I can help
+
+| You need | What I do |
 | --- | --- |
-| E-commerce | Shopify, Shopify Plus, Liquid, Storefront API, WooCommerce |
-| CMS | WordPress (custom themes and plugins), Webflow |
-| Frontend | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| Backend | PHP, Laravel, Livewire, Node.js, Express, REST APIs |
-| Data | MySQL, MariaDB, MongoDB, Supabase |
-| Payments | Stripe, Taylr, Apple Pay, Google Pay, PayPal, JazzCash, Easypaisa |
-| Workflow | Git, Jira, Postman, Figma, Claude, Cursor |
+| **A Shopify store that fits your brand** | Custom Liquid sections, product search and filters, and multi-country stores with local currencies |
+| **A WordPress or WooCommerce site** | Custom themes and plugins, booking and quote systems, headless builds |
+| **Payments that work at checkout** | Card, Apple Pay and Google Pay gateways with 3DS and refunds, plus JazzCash and Easypaisa |
+| **To leave an old platform** | Moves from legacy CMSs to Shopify that keep your design and content |
+| **A web app or API** | Dashboards, order management and real-time tracking in Laravel, Node.js and React |
+| **A faster, easier-to-find site** | Core Web Vitals and technical SEO. Lighthouse scores went up 60–80% on several projects |
+
+## Featured work
+
+| Project | What I built | Built with |
+| --- | --- | --- |
+| **[Taylr payment gateway](https://github.com/muhammad-hamid-jamil/Autify-Digital-Taylr-Payment-Gateway-WooCommerce-)** | WooCommerce gateway with hosted and direct card payments, Apple Pay, Google Pay, 3DS and refunds | PHP, JavaScript |
+| **[JazzCash and Easypaisa gateways](https://github.com/muhammad-hamid-jamil/wc-gateways-pakistan)** | Open plugin for two of Pakistan's most used payment methods, with signed callbacks | PHP, WooCommerce |
+| **[Anatomie](https://www.anatomie.com)** | Collection templates, product search and filters for a US luxury travel clothing brand | Shopify Plus, Liquid |
+| **[The Patchee](https://www.thepatchee.com)** | Stores for Bangladesh, Sri Lanka and the Maldives with local currency and checkout | Shopify, Liquid |
+| **[Al Dar Aljadeed](https://github.com/muhammad-hamid-jamil/Aldar-Real-Estate-WordPress-REST-API)** | Property search across all seven emirates in 10+ languages | Headless WordPress, REST API |
+| **[Trend Windows](https://github.com/muhammad-hamid-jamil/Trendwindows-Shopify-Migration)** | Legacy CMS moved to Shopify with the original design kept | Shopify |
+
+[See more projects on my portfolio](https://muhammad-hamid.vercel.app/)
+
+## Skills
+
+**E-commerce and CMS**
+
+<img alt="Shopify Plus" src="https://img.shields.io/badge/Shopify%20Plus-7AB55C?style=for-the-badge&logo=shopify&logoColor=white">
+<img alt="Liquid" src="https://img.shields.io/badge/Liquid-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white">
+<img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white">
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
+<img alt="Webflow" src="https://img.shields.io/badge/Webflow-146EF5?style=for-the-badge&logo=webflow&logoColor=white">
+
+**Frontend**
+
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white">
+
+**Backend and data**
+
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-D92D20?style=for-the-badge&logo=laravel&logoColor=white">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-13804A?style=for-the-badge&logo=mongodb&logoColor=white">
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-1F8A5B?style=for-the-badge&logo=supabase&logoColor=white">
+
+**Payments**
+
+<img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white">
+<img alt="Apple Pay" src="https://img.shields.io/badge/Apple%20Pay-000000?style=for-the-badge&logo=applepay&logoColor=white">
+<img alt="Google Pay" src="https://img.shields.io/badge/Google%20Pay-4285F4?style=for-the-badge&logo=googlepay&logoColor=white">
+<img alt="PayPal" src="https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white">
+
+**Tools and AI**
+
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
+<img alt="Postman" src="https://img.shields.io/badge/Postman-D9480F?style=for-the-badge&logo=postman&logoColor=white">
+<img alt="Figma" src="https://img.shields.io/badge/Figma-A83A1B?style=for-the-badge&logo=figma&logoColor=white">
+<img alt="Claude" src="https://img.shields.io/badge/Claude-B8573A?style=for-the-badge&logo=claude&logoColor=white">
+<img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white">
+
+## How a project runs
+
+1. **Scope.** We agree on what the site has to do, then I plan the work and estimate it.
+2. **Build.** I work in sprints and review the code before it ships, including anything written with AI tools.
+3. **Test.** I check responsive layouts, speed and SEO before launch.
+4. **Launch and support.** I handle deployment and look after the site once it's live.
 
 ## Experience
 
-- **DevLogics (UK)**: Full-Stack E-commerce Expert, Sep 2026 – Present
-- **Algovio Intelligence**: Senior Software Engineer & Team Lead, 2026 – Present
-- **Markoverment (Australia)**: WordPress & Shopify Developer, Team Lead, Jun 2025 – Present
-- **Websol Solutions**: Full-Stack Developer, Aug 2023 – Present
-- **Autify Digital (UK)**: Senior WordPress / WooCommerce Developer, Feb 2025 – Sep 2026
-- **Solinnovation**: PHP Web Developer, Jun 2022 – Jul 2023
+| Role | Company | Dates |
+| --- | --- | --- |
+| Full-Stack E-commerce Expert | DevLogics (UK) | Sep 2026 – Present |
+| Senior Software Engineer, Team Lead | Algovio Intelligence | 2026 – Present |
+| WordPress and Shopify Developer, Team Lead | Markoverment (Australia) | Jun 2025 – Present |
+| Full-Stack Developer | Websol Solutions | Aug 2023 – Present |
+| Senior WordPress / WooCommerce Developer | Autify Digital (UK) | Feb 2025 – Sep 2026 |
+| PHP Web Developer | Solinnovation | Jun 2022 – Jul 2023 |
 
 BS Software Engineering, Riphah International University (2024)
 
-## Get in touch
+## Have a project in mind?
 
-Have a store, plugin or web app in mind? Email me at [mhamiddeveloper@gmail.com](mailto:mhamiddeveloper@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/muhammad-hamid-dev).
+Send me your current site or a short description of what you need: **[mhamiddeveloper@gmail.com](mailto:mhamiddeveloper@gmail.com)**
